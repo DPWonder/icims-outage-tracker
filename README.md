@@ -1,6 +1,6 @@
 # iCIMS outage tracker: are the career sites back?
 
-**No, not yet.** We can read none of the 2,661 career sites again (checked Monday, December 21, 2026, 10:54 PM Pacific).
+**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 22, 2026, 12:52 AM Pacific).
 
 iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline after what it calls a potential security incident. Its [status page](https://icimsstatuspage.statuspage.io/) says access is expected to start coming back Thursday or Friday, December 24 or 25 (read Monday, December 21, 2026).
 
@@ -16,11 +16,12 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 | Open roles they listed (counting each employer's biggest site only) | more than 190,000 |
 | Software, data, IT and security jobs in the US and Canada among them | about 4,000, at about 520 employers |
 
-## Sites we can read again, by day
+## Web addresses that are back, by day
 
 | Day | Back |
 |---|---|
 | Monday, December 21, 2026 | 0 of 2,661 |
+| Tuesday, December 22, 2026 | 0 of 2,661 |
 
 ## Where those jobs are
 
@@ -45,7 +46,7 @@ About 220 more are remote and about 240 name no place. The whole table, as count
 
 ## How this is counted
 
-- We look up the web address of all 2,661 sites several times a day. A site counts as back when our own nightly reader gets its list of open roles again.
+- We look up the web address of all 2,661 sites several times a day. This is a name lookup only: since December 17 we have opened none of these sites, and we do not read them now. A site counts as back when its web address exists again.
 - Each job is counted once: an employer can run two sites and list the same job on both. We went by the employer's own job number.
 - The total of open roles counts only the biggest site of each employer. Added up, all the sites listed 225,819.
 - These are the sites RoleWeek read, not all of iCIMS. Most of these employers hire in the United States, some in Canada or elsewhere.
