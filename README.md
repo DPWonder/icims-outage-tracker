@@ -44,6 +44,10 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 
 About 220 more are remote and about 240 name no place. The whole table, as counted, is in [data/by_state.csv](data/by_state.csv).
 
+## Who used these numbers
+
+- The Staffing Wire, December 22, 2026: [iCIMS hiring platform still offline on day 6; restoration set to begin Dec. 24 or 25](https://thestaffingwire.com/it-staffing/2026-12-22-icims-hiring-platform-still-offline-on-day-6-restoration-set-to-begin-dec-24-or-25)
+
 ## How this is counted
 
 - We look up the web address of all 2,661 sites several times a day. This is a name lookup only: since December 17 we have opened none of these sites, and we do not read them now. A site counts as back when its web address exists again.
