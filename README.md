@@ -1,12 +1,16 @@
 # iCIMS outage tracker: are the career sites back?
 
-**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 22, 2026, 10:26 PM Pacific).
+**No, not yet.** None of the 2,661 career sites has its web address back (checked Wednesday, December 23, 2026, 12:52 AM Pacific).
 
 iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline after what it calls a potential security incident. 
 
-**When will it be back?** Not before Tuesday, December 29, 2026. On the evening of December 22 iCIMS wrote that customer access will return “no earlier than” that day; its own restoration work is to begin on December 26 or 27. Until then it had named December 24 or 25. Every customer gets at least 24 hours’ notice before its access is turned on, iCIMS says. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 22, 2026.)
+**When will it be back?** No earlier than Tuesday, December 29, 2026: that is iCIMS’s own estimate, written on December 22. Before that it had named December 24 or 25. Its restoration work is to begin on December 26 or 27, and it says every customer gets at least 24 hours’ notice before its access is turned on. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 22, 2026.)
 
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
+
+## For employers on iCIMS
+
+**Can’t open your own job ads?** RoleWeek still has the text of about 1,900 job ads of about 450 of these employers, mostly tech roles, as we first read each one between November 16 and December 17 (a change made later may be missing). Write to us from your company address and you get yours back as one file, free, within one business day: [how](https://roleweek.com/icims-outage/?utm_source=github#ads-back).
 
 ## What went offline
 
@@ -24,6 +28,7 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 |---|---|
 | Monday, December 21, 2026 | 0 of 2,661 |
 | Tuesday, December 22, 2026 | 0 of 2,661 |
+| Wednesday, December 23, 2026 | 0 of 2,661 |
 
 ## Where those jobs are
 
@@ -48,7 +53,7 @@ About 220 more are remote and about 240 name no place. The whole table, as count
 
 ## Who used these numbers
 
-- The Staffing Wire, December 22, 2026: [iCIMS hiring platform still offline on day 6; restoration set to begin Dec. 24 or 25](https://thestaffingwire.com/it-staffing/2026-12-22-icims-hiring-platform-still-offline-on-day-6-restoration-set-to-begin-dec-24-or-25)
+- [The Staffing Wire](https://thestaffingwire.com/it-staffing/2026-12-22-icims-hiring-platform-still-offline-on-day-6-restoration-set-to-begin-dec-24-or-25), December 22, 2026 (written before iCIMS moved its date)
 
 ## How this is counted
 
