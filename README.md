@@ -1,8 +1,10 @@
 # iCIMS outage tracker: are the career sites back?
 
-**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 22, 2026, 12:52 AM Pacific).
+**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 22, 2026, 10:26 PM Pacific).
 
-iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline after what it calls a potential security incident. Its [status page](https://icimsstatuspage.statuspage.io/) says access is expected to start coming back Thursday or Friday, December 24 or 25 (read Monday, December 21, 2026).
+iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline after what it calls a potential security incident. 
+
+**When will it be back?** Not before Tuesday, December 29, 2026. On the evening of December 22 iCIMS wrote that customer access will return “no earlier than” that day; its own restoration work is to begin on December 26 or 27. Until then it had named December 24 or 25. Every customer gets at least 24 hours’ notice before its access is turned on, iCIMS says. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 22, 2026.)
 
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
 
