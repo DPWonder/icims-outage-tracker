@@ -1,10 +1,10 @@
 # iCIMS outage tracker: are the career sites back?
 
-**No, not yet.** None of the 2,661 career sites has its web address back (checked Wednesday, December 23, 2026, 12:52 AM Pacific).
+**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 29, 2026, 11:00 AM Pacific).
 
-iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline after what it calls a potential security incident. 
+iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline. It first spoke of a potential security incident; since December 28 it writes of “a security incident involving unauthorized access to the ICIMS network” and says it has not yet determined whether customer data was accessed. 
 
-**When will it be back?** No earlier than Tuesday, December 29, 2026: that is iCIMS’s own estimate, written on December 22. Before that it had named December 24 or 25. Its restoration work is to begin on December 26 or 27, and it says every customer gets at least 24 hours’ notice before its access is turned on. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 22, 2026.)
+**When will it be back?** There is no date any more. On December 28 iCIMS withdrew its estimate of Tuesday, December 29, and said that it will share a new date once it can confirm one. Access is to return in waves over several days, so not for every employer on the same day. Each customer is to get at least 24 hours’ notice, and iCIMS does not expect to send that notice before the end of the week of December 28 at the earliest. (Its [status page](https://icimsstatuspage.statuspage.io/); written Monday, December 28, 2026.)
 
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
 
@@ -29,6 +29,12 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 | Monday, December 21, 2026 | 0 of 2,661 |
 | Tuesday, December 22, 2026 | 0 of 2,661 |
 | Wednesday, December 23, 2026 | 0 of 2,661 |
+| Thursday, December 24, 2026 | 0 of 2,661 |
+| Friday, December 25, 2026 | 0 of 2,661 |
+| Saturday, December 26, 2026 | 0 of 2,661 |
+| Sunday, December 27, 2026 | 0 of 2,661 |
+| Monday, December 28, 2026 | 0 of 2,661 |
+| Tuesday, December 29, 2026 | 0 of 2,661 |
 
 ## Where those jobs are
 
