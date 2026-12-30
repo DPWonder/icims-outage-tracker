@@ -1,16 +1,18 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down.** None of the 2,661 career sites has its web address back (checked Wednesday, December 30, 2026, 5:36 AM Pacific).
+**Yes, still down.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back (checked Wednesday, December 30, 2026, 6:17 AM Pacific).
 
-This page is kept by RoleWeek, a job site, not by iCIMS. iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline. It first spoke of a potential security incident; since December 28 it writes of “a security incident involving unauthorized access to the ICIMS network” and says it has not yet determined whether customer data was accessed. 
+This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
-**When will it be back?** The first customers in the middle of the week of January 4, by iCIMS’s own estimate, and the others after them. On December 29 iCIMS wrote that access returns in waves, “with the first wave estimated to begin in the middle of next week (the week of January 4th)”, and that it takes “between 7-14 calendar days from there for all waves to be complete”, perhaps less. It plans to tell each customer by email, by midnight Eastern on Tuesday, January 5, which wave it is in. Each is to get at least 24 hours’ notice. Which employer is in which wave cannot be seen from outside. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 29, 2026.)
+**Why is iCIMS down?** On Thursday, December 17, 2026, at 8:00 AM Pacific, iCIMS took its products offline. It first spoke of a potential security incident; since December 28 it writes of “a security incident involving unauthorized access to the ICIMS network” and says it has not yet determined whether customer data was accessed. 
+
+**When will iCIMS be back up?** The first customers in the middle of the week of January 4, by iCIMS’s own estimate, and the others after them. On December 29 iCIMS wrote that access returns in waves, “with the first wave estimated to begin in the middle of next week (the week of January 4th)”, and that it takes “between 7-14 calendar days from there for all waves to be complete”, perhaps less. It plans to tell each customer by email, by midnight Eastern on Tuesday, January 5, which wave it is in. Each is to get at least 24 hours’ notice. Which employer is in which wave cannot be seen from outside. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 29, 2026.)
 
 **Is my application lost?** On December 29 iCIMS wrote that it expects to restore its customers’ data “as of December 16, 2026”. If you applied on December 16 or 17, ask the employer once its site is open whether your application is there. iCIMS also wrote that it is still working “to determine whether and to what extent customer data, including candidate and employee personal data was accessed or acquired”, and that it will notify the customers affected.
 
 **Want to be told?** [Email us the employer’s name](mailto:hello@roleweek.com?subject=Tell%20me%20when%20this%20iCIMS%20site%20is%20back%20%28GitHub%29&body=Employer%3A%20): you get one answer, when iCIMS lets employers in again and that site’s address can be found.
 
-**Want to apply today?** [94 employers](https://roleweek.com/companies/?utm_source=share) each have 3 or more developer jobs from the last 7 days in our lists, and none of those jobs goes through iCIMS.
+**Want to apply today?** [95 employers](https://roleweek.com/companies/?utm_source=share) each have 3 or more developer jobs from the last 7 days in our lists, and none of those jobs goes through iCIMS.
 
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
 
