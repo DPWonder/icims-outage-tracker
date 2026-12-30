@@ -1,6 +1,6 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back (checked Wednesday, December 30, 2026, 6:17 AM Pacific).
+**Yes, still down.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back (checked Wednesday, December 30, 2026, 6:27 AM Pacific).
 
 This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
@@ -10,11 +10,43 @@ This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behin
 
 **Is my application lost?** On December 29 iCIMS wrote that it expects to restore its customers’ data “as of December 16, 2026”. If you applied on December 16 or 17, ask the employer once its site is open whether your application is there. iCIMS also wrote that it is still working “to determine whether and to what extent customer data, including candidate and employee personal data was accessed or acquired”, and that it will notify the customers affected.
 
+**Did I apply through iCIMS?** The page you applied on usually carried the employer’s name, not iCIMS’s. Search your mailbox and your browser’s history for `icims.com`. Finding nothing is not a no: [three places to look, and what you can do today](YOUR_APPLICATION_DATA.md).
+
 **Want to be told?** [Email us the employer’s name](mailto:hello@roleweek.com?subject=Tell%20me%20when%20this%20iCIMS%20site%20is%20back%20%28GitHub%29&body=Employer%3A%20): you get one answer, when iCIMS lets employers in again and that site’s address can be found.
 
 **Want to apply today?** [95 employers](https://roleweek.com/companies/?utm_source=share) each have 3 or more developer jobs from the last 7 days in our lists, and none of those jobs goes through iCIMS.
 
+**More answers:** [Every return date iCIMS has named, and what comes next](TIMELINE.md) · [Was my data accessed, and did I apply through iCIMS?](YOUR_APPLICATION_DATA.md)
+
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
+
+## Where to apply today, near the job you wanted
+
+Left: developer, data, IT and security jobs we had read on iCIMS sites a few hours before the outage. Right: jobs of that kind posted in the last 7 days that you can apply to now, on the employers’ own sites. None of them goes through iCIMS.
+
+| Place | Offline with iCIMS, about | Open now, posted in the last 7 days |
+|---|---|---|
+| Virginia, Maryland and Washington, DC | 1,280 | [Washington DC](https://roleweek.com/jobs/washington-dc/?utm_source=github) 191, [Hampton Roads](https://roleweek.com/jobs/hampton-roads/?utm_source=github) 8 |
+| California | 230 | [San Francisco Bay Area](https://roleweek.com/jobs/san-francisco-bay-area/?utm_source=github) 155, [Los Angeles](https://roleweek.com/jobs/los-angeles/?utm_source=github) 36, [San Diego](https://roleweek.com/jobs/san-diego/?utm_source=github) 22 |
+| Texas | 180 | [Dallas-Fort Worth](https://roleweek.com/jobs/dallas-fort-worth/?utm_source=github) 45, [Austin](https://roleweek.com/jobs/austin/?utm_source=github) 43, [Houston](https://roleweek.com/jobs/houston/?utm_source=github) 19 |
+| Illinois | 140 | [Chicago](https://roleweek.com/jobs/chicago/?utm_source=github) 41 |
+| Massachusetts | 130 | [Boston](https://roleweek.com/jobs/boston/?utm_source=github) 61 |
+| Florida | 130 | [Tampa](https://roleweek.com/jobs/tampa/?utm_source=github) 38, [Miami](https://roleweek.com/jobs/miami/?utm_source=github) 13 |
+| Alabama | 110 | [Huntsville](https://roleweek.com/jobs/huntsville/?utm_source=github) 9 |
+| Colorado | 100 | [Denver-Boulder](https://roleweek.com/jobs/denver-boulder/?utm_source=github) 37, [Colorado Springs](https://roleweek.com/jobs/colorado-springs/?utm_source=github) 9 |
+| Pennsylvania | 90 | [Philadelphia](https://roleweek.com/jobs/philadelphia/?utm_source=github) 19, [Pittsburgh](https://roleweek.com/jobs/pittsburgh/?utm_source=github) 7 |
+| Ohio | 90 | [Columbus](https://roleweek.com/jobs/columbus/?utm_source=github) 12, [Dayton](https://roleweek.com/jobs/dayton/?utm_source=github) 8 |
+| New York | 90 | [New York](https://roleweek.com/jobs/new-york/?utm_source=github) 146 |
+| Arizona | 80 | [Phoenix](https://roleweek.com/jobs/phoenix/?utm_source=github) 25 |
+| North Carolina | 80 | [Raleigh-Durham](https://roleweek.com/jobs/raleigh-durham/?utm_source=github) 16, [Charlotte](https://roleweek.com/jobs/charlotte/?utm_source=github) 23 |
+| Georgia | 70 | [Atlanta](https://roleweek.com/jobs/atlanta/?utm_source=github) 41 |
+| Washington State | 60 | [Seattle](https://roleweek.com/jobs/seattle/?utm_source=github) 79 |
+| Minnesota | 60 | [Minneapolis-St. Paul](https://roleweek.com/jobs/minneapolis/?utm_source=github) 19 |
+| Remote | 220 | [Remote](https://roleweek.com/remote/?utm_source=github) 288 |
+
+**Virginia, Maryland and Washington, DC together hold about a third of these jobs (32 of 100).**
+
+The offline jobs by state or province, as counted, are in [data/by_state.csv](data/by_state.csv).
 
 ## For employers on iCIMS
 
@@ -44,27 +76,6 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 | Monday, December 28, 2026 | 0 of 2,661 |
 | Tuesday, December 29, 2026 | 0 of 2,661 |
 | Wednesday, December 30, 2026 | 0 of 2,661 |
-
-## Where those jobs are
-
-| State or province | Jobs, about |
-|---|---|
-| Virginia | 720 |
-| Maryland | 370 |
-| California | 230 |
-| Texas | 180 |
-| Washington, DC | 180 |
-| Illinois | 140 |
-| Massachusetts | 130 |
-| Florida | 130 |
-| Alabama | 110 |
-| Colorado | 100 |
-| Pennsylvania | 90 |
-| Ohio | 90 |
-
-**Virginia, Maryland and Washington, DC together hold about a third of these jobs (32 of 100).**
-
-About 220 more are remote and about 240 name no place. The whole table, as counted, is in [data/by_state.csv](data/by_state.csv).
 
 ## Who used these numbers
 
