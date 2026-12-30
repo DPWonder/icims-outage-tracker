@@ -1,6 +1,6 @@
 # iCIMS outage timeline: every return date iCIMS has named
 
-**iCIMS now names the week of January 4 for its first customers. It is the third date we have seen it name:** December 24 or 25 and December 29 came and went without a return.
+**On December 29 iCIMS named the week of January 4 for its first customers. It is the third date we have seen it name:** December 24 or 25 and December 29 came and went without a return.
 
 Checked Wednesday, December 30, 2026, 6:27 AM Pacific. Kept by RoleWeek, a job site, not by iCIMS. Whether it is still down stands [on the first page](README.md).
 
@@ -17,7 +17,7 @@ As it wrote on December 29. Which employer is in which wave cannot be seen from 
 
 ## What iCIMS wrote, newest first
 
-Pacific time. Updates that named no new date are left out; we have kept its words since December 21.
+Pacific time. We have kept its words since December 21; until December 29, updates without a new date are left out.
 
 | Its update | When access returns | What else it wrote |
 |---|---|---|

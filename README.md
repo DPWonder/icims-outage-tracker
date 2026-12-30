@@ -1,10 +1,10 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back (checked Wednesday, December 30, 2026, 6:27 AM Pacific).
+**Yes, still down as of Wednesday, December 30, 2026, 6:27 AM Pacific.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back.
 
 This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
-**Why is iCIMS down?** On Thursday, December 17, 2026, at 8:00 AM Pacific, iCIMS took its products offline. It first spoke of a potential security incident; since December 28 it writes of “a security incident involving unauthorized access to the ICIMS network” and says it has not yet determined whether customer data was accessed. 
+**Why is iCIMS down?** On Thursday, December 17, 2026, at 8:00 AM Pacific, iCIMS took its products offline. It first spoke of a potential security incident. On December 28 it wrote of “a security incident involving unauthorized access to the ICIMS network” and that it had not yet determined whether customer data was accessed.
 
 **When will iCIMS be back up?** The first customers in the middle of the week of January 4, by iCIMS’s own estimate, and the others after them. On December 29 iCIMS wrote that access returns in waves, “with the first wave estimated to begin in the middle of next week (the week of January 4th)”, and that it takes “between 7-14 calendar days from there for all waves to be complete”, perhaps less. It plans to tell each customer by email, by midnight Eastern on Tuesday, January 5, which wave it is in. Each is to get at least 24 hours’ notice. Which employer is in which wave cannot be seen from outside. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 29, 2026.)
 
@@ -51,6 +51,8 @@ The offline jobs by state or province, as counted, are in [data/by_state.csv](da
 ## For employers on iCIMS
 
 **Can’t open your own job ads?** RoleWeek still has the text of about 1,900 job ads of about 450 of these employers, mostly tech roles, as we first read each one between November 16 and December 17 (a change made later may be missing). Write to us from your company address and you get yours back as one file, free, within one business day: [how](https://roleweek.com/icims-outage/?utm_source=github#ads-back).
+
+**No way to take applications until iCIMS is back?** [Aethel](https://aethel.pro/hiring-system-offline?ref=roleweek-icims), made by the same team as RoleWeek, gives you one link for a first interview by an AI that says it is an AI. Ten interviews a month are free.
 
 ## What went offline
 
