@@ -1,6 +1,6 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down as of Wednesday, December 30, 2026, 6:27 AM Pacific.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back.
+**Yes, still down as of Wednesday, December 30, 2026, 10:25 AM Pacific.** iCIMS’s estimate of December 29: first customers in the middle of the week of January 4, all of them 7 to 14 calendar days from there. None of the 2,661 career sites has its web address back.
 
 This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
@@ -89,5 +89,6 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 - Each job is counted once: an employer can run two sites and list the same job on both. We went by the employer's own job number.
 - The total of open roles is our floor for different jobs: one employer can have more than one site and list a job on two of them. Added up, all the sites listed 225,819.
 - These are the sites RoleWeek read, not all of iCIMS. Most of these employers hire in the United States, some in Canada or elsewhere.
+- We read iCIMS’s words of December 28 and 29 on December 29, in the copy of its updates on StatusGator, a website that watches status pages, and not on iCIMS’s own page.
 - No employer is named here. If your company's career site is one of these, the page above says how to list a developer role for free until it is back.
 - The numbers may be used with a link to [the page](https://roleweek.com/icims-outage/?utm_source=github). Questions: hello@roleweek.com
