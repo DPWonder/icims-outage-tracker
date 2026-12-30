@@ -1,10 +1,12 @@
 # iCIMS outage tracker: are the career sites back?
 
-**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 29, 2026, 1:58 PM Pacific).
+**No, not yet.** None of the 2,661 career sites has its web address back (checked Tuesday, December 29, 2026, 6:54 PM Pacific).
 
 iCIMS is the hiring system behind many employers' career sites. On Thursday, December 17, 2026, at 8:00 AM Pacific, it took its products offline. It first spoke of a potential security incident; since December 28 it writes of “a security incident involving unauthorized access to the ICIMS network” and says it has not yet determined whether customer data was accessed. 
 
-**When will it be back?** The first customers in the middle of the week of January 4, by iCIMS’s own estimate, and the others after them. On December 29 iCIMS wrote that access returns in waves, “with the first wave estimated to begin in the middle of next week (the week of January 4th)”, and that it takes “between 7-14 calendar days from there for all waves to be complete”, perhaps less. It plans to tell each customer by email, by midnight Eastern on Tuesday, January 5, which wave it is in. Each is to get at least 24 hours’ notice. Which employer is in which wave cannot be seen from outside. iCIMS expects to restore its customers’ data “as of December 16, 2026”: if you applied through it on December 16 or 17, ask the employer whether your application is there. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 29, 2026.)
+**When will it be back?** The first customers in the middle of the week of January 4, by iCIMS’s own estimate, and the others after them. On December 29 iCIMS wrote that access returns in waves, “with the first wave estimated to begin in the middle of next week (the week of January 4th)”, and that it takes “between 7-14 calendar days from there for all waves to be complete”, perhaps less. It plans to tell each customer by email, by midnight Eastern on Tuesday, January 5, which wave it is in. Each is to get at least 24 hours’ notice. Which employer is in which wave cannot be seen from outside. (Its [status page](https://icimsstatuspage.statuspage.io/); written Tuesday, December 29, 2026.)
+
+**Is my application lost?** On December 29 iCIMS wrote that it expects to restore its customers’ data “as of December 16, 2026”. If you applied on December 16 or 17, ask the employer once its site is open whether your application is there. iCIMS also wrote that it is still working “to determine whether and to what extent customer data, including candidate and employee personal data was accessed or acquired”, and that it will notify the customers affected.
 
 The full page, with what to do if the role you want is on one of these sites: **[https://roleweek.com/icims-outage/](https://roleweek.com/icims-outage/?utm_source=github)**
 
@@ -19,7 +21,7 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 | | |
 |---|---|
 | Career sites on icims.com | 2,661 |
-| Open roles they listed (counting each employer's biggest site only) | more than 190,000 |
+| Open roles they listed (our floor for different jobs: one employer can have more than one site and list a job on two) | more than 190,000 |
 | Software, data, IT and security jobs in the US and Canada among them | about 4,000, at about 520 employers |
 
 ## Web addresses that can be found again, by day
@@ -65,7 +67,7 @@ About 220 more are remote and about 240 name no place. The whole table, as count
 
 - We look up the web address of all 2,661 sites several times a day. This is a name lookup only: since December 17 we have opened none of these sites, and we do not read them now. An address that can be found again is a first sign and no proof that an employer's site works: they all lead to one address at iCIMS, and iCIMS says that not every customer gets access on the same day.
 - Each job is counted once: an employer can run two sites and list the same job on both. We went by the employer's own job number.
-- The total of open roles counts only the biggest site of each employer. Added up, all the sites listed 225,819.
+- The total of open roles is our floor for different jobs: one employer can have more than one site and list a job on two of them. Added up, all the sites listed 225,819.
 - These are the sites RoleWeek read, not all of iCIMS. Most of these employers hire in the United States, some in Canada or elsewhere.
 - No employer is named here. If your company's career site is one of these, the page above says how to list a developer role for free until it is back.
 - The numbers may be used with a link to [the page](https://roleweek.com/icims-outage/?utm_source=github). Questions: hello@roleweek.com
