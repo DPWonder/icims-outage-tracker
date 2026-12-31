@@ -2,7 +2,7 @@
 
 **On December 29 iCIMS named the week of January 4 for its first customers. It is the third date we have seen it name:** December 24 or 25 and December 29 came and went without a return.
 
-Checked Wednesday, December 30, 2026, 10:25 AM Pacific. Kept by RoleWeek, a job site, not by iCIMS. Whether it is still down stands [on the first page](README.md).
+Checked Thursday, December 31, 2026, 10:54 AM Pacific. Kept by RoleWeek, a job site, not by iCIMS. Whether it is still down stands [on the first page](README.md).
 
 ## What comes next, by iCIMS’s own plan
 
