@@ -2,7 +2,7 @@
 
 **By what we have read, iCIMS’s newest word is of Thursday, December 31: first customers in the middle of the week of January 4.**
 
-Checked Friday, January 1, 2027, 6:07 AM Pacific. Kept by RoleWeek, a job site, not by iCIMS. Whether it is still down stands [on the first page](README.md).
+Checked Friday, January 1, 2027, 10:54 AM Pacific. Kept by RoleWeek, a job site, not by iCIMS. Whether it is still down stands [on the first page](README.md).
 
 ## What comes next, by iCIMS’s own plan
 

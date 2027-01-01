@@ -1,6 +1,6 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down as of Friday, January 1, 2027, 6:07 AM Pacific.** iCIMS’s estimate of December 31: first customers in the middle of the week of January 4. None of the 2,661 career sites has its web address back.
+**Yes, still down as of Friday, January 1, 2027, 10:54 AM Pacific.** iCIMS’s estimate of December 31: first customers in the middle of the week of January 4. None of the 2,661 career sites has its web address back.
 
 This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
@@ -27,8 +27,8 @@ Left: developer, data, IT and security jobs we had read on iCIMS sites a few hou
 | Place | Offline with iCIMS, about | Open now, posted in the last 7 days |
 |---|---|---|
 | Virginia, Maryland and Washington, DC | 1,280 | [Washington DC](https://roleweek.com/jobs/washington-dc/?utm_source=github) 196, [Hampton Roads](https://roleweek.com/jobs/hampton-roads/?utm_source=github) 7 |
-| California | 230 | [San Francisco Bay Area](https://roleweek.com/jobs/san-francisco-bay-area/?utm_source=github) 169, [Los Angeles](https://roleweek.com/jobs/los-angeles/?utm_source=github) 38, [San Diego](https://roleweek.com/jobs/san-diego/?utm_source=github) 22 |
-| Texas | 180 | [Dallas-Fort Worth](https://roleweek.com/jobs/dallas-fort-worth/?utm_source=github) 44, [Austin](https://roleweek.com/jobs/austin/?utm_source=github) 51, [Houston](https://roleweek.com/jobs/houston/?utm_source=github) 14 |
+| California | 230 | [San Francisco Bay Area](https://roleweek.com/jobs/san-francisco-bay-area/?utm_source=github) 167, [Los Angeles](https://roleweek.com/jobs/los-angeles/?utm_source=github) 38, [San Diego](https://roleweek.com/jobs/san-diego/?utm_source=github) 22 |
+| Texas | 180 | [Dallas-Fort Worth](https://roleweek.com/jobs/dallas-fort-worth/?utm_source=github) 44, [Austin](https://roleweek.com/jobs/austin/?utm_source=github) 49, [Houston](https://roleweek.com/jobs/houston/?utm_source=github) 14 |
 | Illinois | 140 | [Chicago](https://roleweek.com/jobs/chicago/?utm_source=github) 33 |
 | Massachusetts | 130 | [Boston](https://roleweek.com/jobs/boston/?utm_source=github) 50 |
 | Florida | 130 | [Tampa](https://roleweek.com/jobs/tampa/?utm_source=github) 28, [Miami](https://roleweek.com/jobs/miami/?utm_source=github) 8 |
