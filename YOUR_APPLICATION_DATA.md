@@ -1,8 +1,8 @@
 # iCIMS security incident: was my data accessed, and did I apply through iCIMS?
 
-**In its update of December 29, 2026 iCIMS did not say that applicants’ data was taken, and it did not rule it out.** It wrote that it is still working “to determine whether and to what extent customer data, including candidate and employee personal data was accessed or acquired”, and that it will notify the customers affected. Its customers are the employers, so word about your own data would most likely come from an employer you applied to.
+**What iCIMS has written about applicants’ data, last on Thursday, December 31:** On December 29 iCIMS wrote that it expects to restore its customers’ data “as of December 16, 2026”. If you applied on December 16 or 17, ask the employer once its site is open whether your application is there. iCIMS also wrote that it is still working “to determine whether and to what extent customer data, including candidate and employee personal data was accessed or acquired”, and that it will notify the customers affected. Its customers are the employers, so word about your own data would most likely come from an employer you applied to.
 
-Checked Thursday, December 31, 2026. Kept by RoleWeek, a job site, not by iCIMS. Only what iCIMS itself wrote, with the day; the next dates stand in the [timeline](TIMELINE.md).
+Checked Friday, January 1, 2027. Kept by RoleWeek, a job site, not by iCIMS. Only what iCIMS itself wrote, with the day; the next dates stand in the [timeline](TIMELINE.md).
 
 ## Did I apply through iCIMS?
 
