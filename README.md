@@ -1,6 +1,6 @@
 # iCIMS outage tracker: is iCIMS still down?
 
-**Yes, still down as of Friday, January 1, 2027, 10:54 AM Pacific.** iCIMS’s estimate of December 31: first customers in the middle of the week of January 4. None of the 2,661 career sites has its web address back.
+**Yes, still down as of Friday, January 1, 2027, 6:16 PM Pacific.** iCIMS’s estimate of December 31: first customers in the middle of the week of January 4. None of the 2,661 career sites has its web address back.
 
 This page is kept by RoleWeek, a job site, not by iCIMS, the hiring system behind many employers' career sites.
 
@@ -26,8 +26,8 @@ Left: developer, data, IT and security jobs we had read on iCIMS sites a few hou
 
 | Place | Offline with iCIMS, about | Open now, posted in the last 7 days |
 |---|---|---|
-| Virginia, Maryland and Washington, DC | 1,280 | [Washington DC](https://roleweek.com/jobs/washington-dc/?utm_source=github) 196, [Hampton Roads](https://roleweek.com/jobs/hampton-roads/?utm_source=github) 7 |
-| California | 230 | [San Francisco Bay Area](https://roleweek.com/jobs/san-francisco-bay-area/?utm_source=github) 167, [Los Angeles](https://roleweek.com/jobs/los-angeles/?utm_source=github) 38, [San Diego](https://roleweek.com/jobs/san-diego/?utm_source=github) 22 |
+| Virginia, Maryland and Washington, DC | 1,280 | [Washington DC](https://roleweek.com/jobs/washington-dc/?utm_source=github) 197, [Hampton Roads](https://roleweek.com/jobs/hampton-roads/?utm_source=github) 7 |
+| California | 230 | [San Francisco Bay Area](https://roleweek.com/jobs/san-francisco-bay-area/?utm_source=github) 166, [Los Angeles](https://roleweek.com/jobs/los-angeles/?utm_source=github) 38, [San Diego](https://roleweek.com/jobs/san-diego/?utm_source=github) 22 |
 | Texas | 180 | [Dallas-Fort Worth](https://roleweek.com/jobs/dallas-fort-worth/?utm_source=github) 44, [Austin](https://roleweek.com/jobs/austin/?utm_source=github) 49, [Houston](https://roleweek.com/jobs/houston/?utm_source=github) 14 |
 | Illinois | 140 | [Chicago](https://roleweek.com/jobs/chicago/?utm_source=github) 33 |
 | Massachusetts | 130 | [Boston](https://roleweek.com/jobs/boston/?utm_source=github) 50 |
@@ -36,13 +36,13 @@ Left: developer, data, IT and security jobs we had read on iCIMS sites a few hou
 | Colorado | 100 | [Denver-Boulder](https://roleweek.com/jobs/denver-boulder/?utm_source=github) 34, [Colorado Springs](https://roleweek.com/jobs/colorado-springs/?utm_source=github) 9 |
 | Pennsylvania | 90 | [Philadelphia](https://roleweek.com/jobs/philadelphia/?utm_source=github) 18, [Pittsburgh](https://roleweek.com/jobs/pittsburgh/?utm_source=github) 6 |
 | Ohio | 90 | [Columbus](https://roleweek.com/jobs/columbus/?utm_source=github) 10, [Dayton](https://roleweek.com/jobs/dayton/?utm_source=github) 7 |
-| New York | 90 | [New York](https://roleweek.com/jobs/new-york/?utm_source=github) 114 |
+| New York | 90 | [New York](https://roleweek.com/jobs/new-york/?utm_source=github) 115 |
 | Arizona | 80 | [Phoenix](https://roleweek.com/jobs/phoenix/?utm_source=github) 20 |
 | North Carolina | 80 | [Raleigh-Durham](https://roleweek.com/jobs/raleigh-durham/?utm_source=github) 17, [Charlotte](https://roleweek.com/jobs/charlotte/?utm_source=github) 12 |
 | Georgia | 70 | [Atlanta](https://roleweek.com/jobs/atlanta/?utm_source=github) 44 |
 | Washington State | 60 | [Seattle](https://roleweek.com/jobs/seattle/?utm_source=github) 84 |
 | Minnesota | 60 | [Minneapolis-St. Paul](https://roleweek.com/jobs/minneapolis/?utm_source=github) 25 |
-| Remote | 220 | [Remote](https://roleweek.com/remote/?utm_source=github) 282 |
+| Remote | 220 | [Remote](https://roleweek.com/remote/?utm_source=github) 284 |
 
 **Virginia, Maryland and Washington, DC together hold about a third of these jobs (32 of 100).**
 
@@ -91,6 +91,6 @@ RoleWeek reads employers' career sites every night to list developer jobs. A few
 - Each job is counted once: an employer can run two sites and list the same job on both. We went by the employer's own job number.
 - The total of open roles is our floor for different jobs: one employer can have more than one site and list a job on two of them. Added up, all the sites listed 225,819.
 - These are the sites RoleWeek read, not all of iCIMS. Most of these employers hire in the United States, some in Canada or elsewhere.
-- We read iCIMS’s words of December 28 and 29 on December 29, in the copy of its updates on StatusGator, a website that watches status pages, and not on iCIMS’s own page. That its estimate still stood on December 31 we take from two reports: The Next Web (January 1) and hassanbaryar.com (December 31).
+- We read iCIMS’s words of December 28 and 29 on December 29, in the copy of its updates on StatusGator, a website that watches status pages, and not on iCIMS’s own page. Its words of December 31 we take from three reports: hassanbaryar.com (December 31), The Next Web and Immigration Analytics (January 1).
 - No employer is named here. If your company's career site is one of these, the page above says how to list a developer role for free until it is back.
 - The numbers may be used with a link to [the page](https://roleweek.com/icims-outage/?utm_source=github). Questions: hello@roleweek.com
